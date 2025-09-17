@@ -1,14 +1,18 @@
-import {Link} from "react-router-dom";
+import { Outlet } from "react-router-dom";
 
-export default function Home(){
-    return {
+export default function Layout(){
+    return (
         
         <>
-        <headers>
-        <nav>
-        <Link to="?" className="nav-link">Home</Link>
-        </nav>
-        </headers>
+            <headers>
+                <nav>
+                    <Link to="?" className="nav-link">Home</Link>
+                </nav>
+            </headers>
+
+            <main>
+                <Outlet />
+            </main>
         </>
-    };
+    );
 }
